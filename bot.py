@@ -56,15 +56,15 @@ RICERCHE = [
         "parole_vietate": ["ps3", "ps5", "legacy", "thieves"],
         "destinatari": ["mio"]
     },
- #   {
- #       "nome": "Gotham Knights PS5",
- #       "url": "https://www.vinted.it/catalog?search_text=gotham%20knights&catalog[]=3026&video_game_platform_ids[]=1281&order=newest_first",
- #       "prezzo_max": 8,
- #       "prezzo_minimo_digitale": 7.49,
- #       "parole_obbligatorie": ["gotham", "knights"],
- #       "parole_vietate": ["ps4", "xbox"],
- #       "destinatari": ["mio"]
- #   },
+    {
+        "nome": "Red Dead Redemption 2",
+        "url": "https://www.vinted.it/catalog?search_text=red%20dead%20redemption%202&catalog[]=3026&page=1&time=1796300419&video_game_platform_ids[]=1280&video_game_platform_ids[]=1281&order=newest_first",
+        "prezzo_max": 10,
+        "prezzo_minimo_digitale": 20,
+        "parole_obbligatorie": ["red", "2"],
+        "parole_vietate": ["xbox"],
+        "destinatari": ["mio"]
+    },
     {
         "nome": "Silent Hill f PS5",
         "url": "https://www.vinted.it/catalog?search_text=silent%20hill%20f&catalog[]=3026&video_game_platform_ids[]=1281&order=newest_first",
